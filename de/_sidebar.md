@@ -1,0 +1,4 @@
+- [Startseite](/de/)
+- [Berufserfahrung](/de/experience.md)
+- [Fachliche Schwerpunkte](/de/expertise.md)
+- [Ausbildung & Hintergrund](/de/education.md)

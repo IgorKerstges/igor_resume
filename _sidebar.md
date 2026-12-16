@@ -1,1 +1,4 @@
 - [Home](/)
+- [Experience](experience.md)
+- [Expertise](expertise.md)
+- [Education & Background](education.md)
